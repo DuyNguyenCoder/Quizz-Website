@@ -5,10 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#1a56db">
 <meta name="color-scheme" content="light dark">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Trắc nghiệm">
-<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <title>Bài tập trắc nghiệm mỗi ngày</title>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
@@ -28,70 +24,51 @@
     --blue-bg:#1b2740;--shadow:none
   }
 }
-*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+*{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--text);
   font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
-  padding:env(safe-area-inset-top) env(safe-area-inset-right) 0 env(safe-area-inset-left);overscroll-behavior-y:none}
-body.noscroll{overflow:hidden}
-.wrap{max-width:900px;margin:0 auto;padding:10px 14px 120px}
-h1{font-size:1.3rem;margin:0}
+  padding:env(safe-area-inset-top) env(safe-area-inset-right) 0 env(safe-area-inset-left)}
+.wrap{max-width:900px;margin:0 auto;padding:14px 14px 110px}
+h1{font-size:1.35rem;margin:0}
 h2{font-size:1.05rem;margin:0}
 h3{margin:0 0 10px}
 h4{margin:14px 0 6px}
 a{color:var(--primary)}
 .muted{color:var(--muted)}
 .center{text-align:center}
-.small{font-size:.88rem}
-.top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:6px 0 10px;flex-wrap:wrap}
-.bar{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:16px 0 6px;flex-wrap:wrap}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:6px 0 12px;flex-wrap:wrap}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:18px 0 6px;flex-wrap:wrap}
 .actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}
 .btn{appearance:none;display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid var(--line);
-  background:var(--card);color:var(--text);border-radius:12px;padding:10px 14px;font:inherit;font-weight:600;
-  min-height:46px;cursor:pointer;text-decoration:none;text-align:center}
+  background:var(--card);color:var(--text);border-radius:10px;padding:10px 14px;font:inherit;font-weight:600;
+  min-height:44px;cursor:pointer;text-decoration:none}
 .btn.primary{background:var(--primary);color:var(--primary-text);border-color:var(--primary)}
 .btn.danger{color:var(--red)}
-.btn.small{min-height:40px;padding:6px 12px;font-size:.92rem}
+.btn.small{min-height:38px;padding:6px 12px;font-size:.92rem}
 .btn:disabled{opacity:.5;cursor:default}
-.btn:active{filter:brightness(.93)}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:10px 0;box-shadow:var(--shadow)}
 .card.daily{background:var(--blue-bg);display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
 .card.empty{text-align:center;color:var(--muted);padding:26px 14px}
-.card.warn{background:var(--yellow-bg);color:var(--yellow);border-color:var(--yellow)}
 .sec{display:flex;flex-direction:column;gap:8px}
-.sname{font-size:1.15rem;font-weight:700;text-decoration:none;color:var(--text);overflow-wrap:anywhere}
+.sname{font-size:1.15rem;font-weight:700;text-decoration:none;color:var(--text)}
 .chips{display:flex;flex-wrap:wrap;gap:4px 14px;font-weight:600;font-size:.92rem}
 .c-red{color:var(--red)}.c-yellow{color:var(--yellow)}.c-green{color:var(--green)}.c-blue{color:var(--primary)}.c-gray{color:var(--muted)}
-/* ---- thanh trên + tab ---- */
-.topbar{position:sticky;top:0;z-index:15;background:var(--bg);display:flex;align-items:center;gap:6px;
-  padding:8px 0;margin:0 0 4px}
-.topbar .ttl{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.iconbtn{appearance:none;flex:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);
-  color:var(--text);font:inherit;font-size:1.3rem;font-weight:700;display:inline-flex;align-items:center;justify-content:center;
-  text-decoration:none;cursor:pointer}
-.tabs{display:flex;background:var(--line);border-radius:12px;padding:3px;margin:6px 0 10px;gap:3px}
-.tab{flex:1;text-align:center;padding:10px 6px;border-radius:10px;text-decoration:none;font-weight:700;color:var(--muted)}
-.tab.on{background:var(--card);color:var(--text);box-shadow:var(--shadow)}
-/* ---- danh sách câu hỏi ---- */
-.qrow{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:flex-start;border:1px solid var(--line);border-left-width:6px;
-  border-radius:12px;padding:10px;margin:8px 0;background:var(--card)}
+.qrow{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);border-left-width:6px;border-radius:12px;
+  padding:10px;margin:8px 0;background:var(--card)}
 .qrow.red{border-left-color:var(--red);background:var(--red-bg)}
 .qrow.yellow{border-left-color:var(--yellow);background:var(--yellow-bg)}
 .qrow.green{border-left-color:var(--green);background:var(--green-bg)}
-.qrow.picked{outline:3px solid var(--primary)}
 .qnum{min-width:26px;font-weight:700;color:var(--muted)}
 .qmain{flex:1;min-width:0}
 .qtext{white-space:pre-wrap;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .qmeta{font-size:.85rem;color:var(--muted);margin-top:4px}
-.qact{display:flex;gap:6px;width:100%;justify-content:flex-end}
-.qrow input[type=checkbox]{margin-top:2px}
-@media (min-width:600px){.qrow{flex-wrap:nowrap}.qact{width:auto;flex-direction:column}}
-.toolbar{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin:8px 0}
-.toolbar label,.checks label{display:inline-flex;align-items:center;gap:8px;font-weight:600}
-input[type=checkbox],input[type=radio]{width:22px;height:22px;accent-color:var(--primary);flex:none}
-input[type=text],textarea,select{width:100%;font:inherit;color:var(--text);background:var(--bg);border:1px solid var(--line);
-  border-radius:10px;padding:10px;min-height:46px}
+.qact{display:flex;flex-direction:column;gap:6px}
+.toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}
+.toolbar label{display:inline-flex;align-items:center;gap:6px;font-weight:600}
+input[type=checkbox],input[type=radio]{width:20px;height:20px;accent-color:var(--primary)}
+input[type=text],textarea{width:100%;font:inherit;color:var(--text);background:var(--bg);border:1px solid var(--line);
+  border-radius:10px;padding:10px;min-height:44px}
 textarea{resize:vertical}
 .optrow{display:flex;align-items:center;gap:8px;margin:6px 0}
 .optrow label{font-weight:700;min-width:22px}
@@ -100,17 +77,6 @@ textarea{resize:vertical}
 .mhead .muted{flex:1}
 .prev img,.prev video{max-width:100%;max-height:180px;margin-top:8px;border-radius:8px}
 .prev audio{width:100%;margin-top:8px}
-/* ---- nút nổi + thanh dưới ---- */
-.fab{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:calc(18px + env(safe-area-inset-bottom));width:62px;height:62px;
-  border-radius:50%;border:0;background:var(--primary);color:var(--primary-text);font-size:2rem;line-height:1;cursor:pointer;
-  box-shadow:0 4px 14px rgba(0,0,0,.3);z-index:20}
-.navbar{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);
-  padding:10px 14px calc(10px + env(safe-area-inset-bottom));z-index:20}
-.navbar .in{max-width:900px;margin:0 auto;display:flex;gap:8px;justify-content:space-between;align-items:center}
-.navbar .in .btn{flex:1;padding:10px 4px;font-size:.93rem;white-space:nowrap;min-width:0}
-.navbar .in .btn.primary{flex:1.6}
-.navbar .in .btn.x{flex:0 0 48px;padding:10px 0}
-.navbar .cnt{font-weight:700;white-space:nowrap}
 /* ---- màn hình làm bài ---- */
 .qhead{display:flex;justify-content:space-between;align-items:center;gap:8px}
 .pbar{height:8px;background:var(--line);border-radius:6px;overflow:hidden;margin:8px 0 14px}
@@ -119,54 +85,30 @@ textarea{resize:vertical}
 .qmedia img,.qmedia video{max-width:100%;max-height:300px;border-radius:10px;display:block;margin:8px 0}
 .qmedia audio{width:100%;margin:8px 0}
 .opt{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;background:var(--card);color:var(--text);
-  border:2px solid var(--line);border-radius:12px;padding:12px;margin:8px 0;font:inherit;font-size:1.05rem;cursor:pointer;min-height:54px}
+  border:2px solid var(--line);border-radius:12px;padding:12px;margin:8px 0;font:inherit;font-size:1.05rem;cursor:pointer;min-height:52px}
 .opt .letter{flex:none;width:30px;height:30px;border-radius:50%;background:var(--line);display:flex;align-items:center;
   justify-content:center;font-weight:700}
 .opt .otext{white-space:pre-wrap;overflow-wrap:anywhere;padding-top:3px}
 .opt.sel{border-color:var(--primary);background:var(--blue-bg)}
 .opt.sel .letter{background:var(--primary);color:var(--primary-text)}
-/* ---- luyện phát âm ---- */
-.target{font-size:1.9rem;font-weight:800;text-align:center;margin:18px 0 4px;overflow-wrap:anywhere;white-space:pre-wrap}
-.mic{display:block;margin:14px auto;width:104px;height:104px;border-radius:50%;border:0;background:var(--primary);color:var(--primary-text);
-  font-size:2.6rem;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.25)}
-.mic.on{background:var(--red);color:#fff;animation:pulse 1.1s infinite}
-.mic:disabled{opacity:.4}
-@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(217,48,37,.5)}100%{box-shadow:0 0 0 24px rgba(217,48,37,0)}}
-.words{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:10px 0;font-size:1.5rem;font-weight:800}
-.w{padding:2px 10px;border-radius:8px}
-.w.ok{color:var(--green)}
-.w.close{color:var(--yellow);background:var(--yellow-bg)}
-.w.wrong{color:var(--red);background:var(--red-bg)}
-.w.missing{color:var(--red);text-decoration:line-through}
-.errs{margin:8px 0;padding-left:0;list-style:none}
-.errs li{padding:6px 0;border-top:1px solid var(--line)}
-/* ---- hộp thoại: dạng tấm trượt từ dưới lên trên điện thoại ---- */
+.navbar{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);
+  padding:10px 14px calc(10px + env(safe-area-inset-bottom));z-index:20}
+.navbar .in{max-width:900px;margin:0 auto;display:flex;gap:8px;justify-content:space-between}
+.navbar .in .btn{flex:1}
+/* ---- hộp thoại ---- */
 .overlay{position:fixed;inset:0;background:rgba(0,0,0,.5);display:flex;align-items:flex-end;justify-content:center;z-index:50}
-.modal{background:var(--card);color:var(--text);width:100%;max-width:560px;max-height:92vh;max-height:92dvh;display:flex;flex-direction:column;
-  border-radius:16px 16px 0 0;padding:16px 16px calc(14px + env(safe-area-inset-bottom))}
-.modal.wide{max-width:680px}
-.modal .mbody{overflow:auto;flex:1;min-height:0;-webkit-overflow-scrolling:touch}
-.mfoot{display:flex;gap:8px;justify-content:flex-end;margin-top:12px;flex-wrap:wrap}
-.mfoot .btn{flex:1;min-width:90px}
-@media (max-width:640px){.modal.full{max-width:none;height:100%;max-height:100%;border-radius:0;padding-top:calc(14px + env(safe-area-inset-top))}}
-@media (min-width:700px){.overlay{align-items:center}.modal{border-radius:16px}.mfoot .btn{flex:none}}
-.sheet{display:flex;flex-direction:column;gap:8px}
-.sheet .btn{justify-content:flex-start;font-size:1.05rem;min-height:52px}
+.modal{background:var(--card);color:var(--text);width:100%;max-width:560px;max-height:92vh;overflow:auto;
+  border-radius:16px 16px 0 0;padding:16px 16px calc(16px + env(safe-area-inset-bottom))}
+.modal.wide{max-width:640px}
+.mfoot{display:flex;gap:8px;justify-content:flex-end;margin-top:14px;flex-wrap:wrap}
+@media (min-width:700px){.overlay{align-items:center}.modal{border-radius:16px}}
 .score{font-size:2.6rem;font-weight:800;text-align:center}
 .rev{padding:8px 0;border-top:1px solid var(--line);white-space:pre-wrap;overflow-wrap:anywhere}
-.checks label{display:flex;padding:8px 0}
-/* ---- dán văn bản ---- */
-.pitem{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);border-left-width:6px;border-radius:12px;padding:8px 10px;margin:6px 0}
-.pitem.ok{border-left-color:var(--green);background:var(--green-bg)}
-.pitem.bad{border-left-color:var(--red);background:var(--red-bg)}
-.pitem.picked{outline:3px solid var(--primary)}
-.pitem .qtext{-webkit-line-clamp:2}
-details{margin:6px 0}
-summary{cursor:pointer;font-weight:600;color:var(--primary)}
-pre.hint{white-space:pre-wrap;background:var(--bg);border-radius:10px;padding:10px;font:.85rem/1.4 ui-monospace,Menlo,Consolas,monospace;margin:6px 0}
+.checks label{display:flex;gap:10px;align-items:center;padding:8px 0}
 #toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);background:#111;color:#fff;padding:10px 16px;
   border-radius:10px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:99;max-width:90vw;text-align:center}
 #toast.show{opacity:.95}
+@media print{.navbar,.actions{display:none}}
 </style>
 </head>
 <body>
@@ -193,27 +135,18 @@ https://github.com/nodeca/pako/blob/main/LICENSE
 'use strict';
 
 /* ==========================================================================
-   BÀI TẬP TRẮC NGHIỆM MỖI NGÀY – BẢN WEB (đủ chức năng như bản máy tính)
-   Cấu trúc file (đọc từ trên xuống):
+   BÀI TẬP TRẮC NGHIỆM MỖI NGÀY – BẢN WEB
+   Cấu trúc file này (đọc từ trên xuống):
      1. Cấu hình      2. Tiện ích      3. Cơ sở dữ liệu (IndexedDB)
-     4. Dữ liệu trong bộ nhớ + thống kê      5. Hộp thoại
-     6. Đọc văn bản thô + so sánh phát âm (thuật toán)
-     7. Xuất / nhập gói .zip (dùng chung với phần mềm trên máy tính)
-     8. Các màn hình: Trang chủ, Trang mục (Trắc nghiệm / Phát âm), Làm bài, Luyện phát âm
-     9. Khởi động
+     4. Dữ liệu trong bộ nhớ + thống kê      5. Giao diện hộp thoại
+     6. Xuất / nhập gói .zip (dùng chung với phần mềm trên máy tính)
+     7. Các màn hình: Trang chủ, Trang mục, Làm bài      8. Khởi động
    ========================================================================== */
 
 /* ---------- 1. CẤU HÌNH (sửa nhanh ở đây) ---------- */
 const AUTO_FINISH = true;               // true: làm hết các câu thì tự chấm điểm
 const DAILY_SHUFFLE = true;             // "Bài hôm nay": xáo câu hỏi và đáp án
-const SKIP_DUP_DEFAULT = true;          // dán văn bản: mặc định bỏ qua câu trùng nội dung
 const GOOD_SCORE = 80, OK_SCORE = 50;   // điểm >= GOOD: xanh, >= OK: vàng, thấp hơn: đỏ
-const PRONUNCIATION_PASS = 80;          // điểm phát âm >= số này là ĐẠT
-const CLOSE_SIMILARITY = 0.6;           // từ nghe được giống từ cần đọc >= 60% ký tự thì tính "gần đúng"
-const MAX_RECORD_SECONDS = 15;          // tự dừng nghe sau bấy nhiêu giây
-const SPEECH_LANGS = [['English (US)', 'en-US'], ['English (UK)', 'en-GB'], ['Tiếng Việt', 'vi-VN'],
-  ['Français', 'fr-FR'], ['日本語', 'ja-JP'], ['中文', 'zh-CN'], ['한국어', 'ko-KR']];
-const SPEECH_DEFAULT_LANG = 'en-US';
 const PACK_FORMAT = 'baitracnghiem-pack', PACK_VERSION = 1;   // phải khớp với phần mềm trên máy tính
 const LETTERS = 'ABCD';
 // [mã cột, nhãn, loại file cho phép, biểu tượng]
@@ -221,8 +154,6 @@ const MEDIA_KINDS = [['image', 'Ảnh', 'image/*', '🖼'], ['audio', 'Âm thanh
 const MIME = {png: 'image/png', jpg: 'image/jpeg', jpeg: 'image/jpeg', gif: 'image/gif', bmp: 'image/bmp', webp: 'image/webp',
   mp3: 'audio/mpeg', wav: 'audio/wav', ogg: 'audio/ogg', m4a: 'audio/mp4', flac: 'audio/flac',
   mp4: 'video/mp4', webm: 'video/webm', mov: 'video/quicktime', mkv: 'video/x-matroska', avi: 'video/x-msvideo', wmv: 'video/x-ms-wmv'};
-const LANG_NAMES = Object.fromEntries(SPEECH_LANGS.map(([n, c]) => [c, n]));
-const SpeechRec = window.SpeechRecognition || window.webkitSpeechRecognition;
 
 /* ---------- 2. TIỆN ÍCH ---------- */
 const $ = (s, r = document) => r.querySelector(s);
@@ -232,15 +163,6 @@ const todayStr = () => nowStr().slice(0, 10);
 const fmt = n => String(Math.round(n * 10) / 10);
 const extOf = name => { const m = /\.([A-Za-z0-9]+)$/.exec(name || ''); return m ? m[1].toLowerCase() : ''; };
 const byName = (a, b) => a.name.localeCompare(b.name, 'vi');
-const naturalKey = name => String(name).toLowerCase().split(/(\d+)/).map(p => (/^\d+$/.test(p) ? [0, +p] : [1, p]));
-function naturalCmp(a, b) {                          // 1, 2, ..., 10 (sắp theo số trong tên file)
-  const x = naturalKey(a.name), y = naturalKey(b.name);
-  for (let i = 0; i < Math.min(x.length, y.length); i++) {
-    if (x[i][0] !== y[i][0]) return x[i][0] - y[i][0];
-    if (x[i][1] !== y[i][1]) return x[i][1] < y[i][1] ? -1 : 1;
-  }
-  return x.length - y.length;
-}
 function shuffle(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 
 // Tạo phần tử HTML. Luôn dùng textContent nên nội dung câu hỏi (kể cả từ gói người khác gửi) không thể chèn mã.
@@ -269,50 +191,27 @@ let viewUrls = [];                                   // địa chỉ tạm của
 const urlOf = (blob, bucket = viewUrls) => { const u = URL.createObjectURL(blob); bucket.push(u); return u; };
 const revoke = bucket => bucket.splice(0).forEach(u => URL.revokeObjectURL(u));
 
-function pickFiles(accept, multiple, cb) {           // mở hộp chọn file của hệ điều hành
-  const inp = h('input', {type: 'file', accept, multiple, style: {display: 'none'}});
-  inp.addEventListener('change', () => { const fs = Array.from(inp.files || []); inp.remove(); if (fs.length) cb(fs); });
+function pickFile(accept, cb) {                      // mở hộp chọn file của hệ điều hành
+  const inp = h('input', {type: 'file', accept, style: {display: 'none'}});
+  inp.addEventListener('change', () => { const f = inp.files && inp.files[0]; inp.remove(); if (f) cb(f); });
   inp.addEventListener('cancel', () => inp.remove());
   document.body.append(inp); inp.click();
 }
-const pickFile = (accept, cb) => pickFiles(accept, false, fs => cb(fs[0]));
-function fileToMedia(f) {                            // File -> {blob, ext}, hoặc null nếu định dạng chưa hỗ trợ
-  const ext = extOf(f.name) || (f.type.split('/')[1] || '');
-  if (!MIME[ext]) { toast('Định dạng .' + (ext || '?') + ' chưa được hỗ trợ.'); return null; }
-  return {blob: new Blob([f], {type: f.type || MIME[ext]}), ext};
-}
-const isIOS = () => /iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
 function download(blob, name) {
   const u = URL.createObjectURL(blob), a = h('a', {href: u, download: name});
   document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(u), 15000);
 }
-// Trên iPhone/iPad việc tải file kiểu thường dễ bị kẹt, nên dùng khung Chia sẻ của iOS (Lưu vào Tệp, AirDrop...).
-// Safari chỉ cho chia sẻ khi người dùng vừa chạm, vì vậy có một hộp thoại trung gian với nút bấm.
-async function deliver(blob, name) {
-  const file = new File([blob], name, {type: 'application/zip'});
-  if (!(isIOS() && navigator.canShare && navigator.canShare({files: [file]}))) { download(blob, name); return; }
-  await new Promise(res => {
-    const m = openModal('Gói đã sẵn sàng', [h('p', {}, h('b', {}, name)),
-      h('p', {class: 'muted'}, 'Bấm “Lưu / chia sẻ”, rồi chọn “Lưu vào Tệp” hoặc AirDrop để chuyển sang máy tính.')], [
-      h('button', {class: 'btn', onclick: () => m.close()}, 'Đóng'),
-      h('button', {class: 'btn', onclick: () => download(blob, name)}, 'Tải xuống'),
-      h('button', {class: 'btn primary', onclick: async () => {
-        try { await navigator.share({files: [file], title: name}); m.close(); }
-        catch (e) { if (e && e.name !== 'AbortError') toast('Không chia sẻ được. Hãy thử nút “Tải xuống”.'); }
-      }}, '📤 Lưu / chia sẻ')], {sticky: true, onClose: () => res()});
-  });
-}
 
 /* ---------- 3. CƠ SỞ DỮ LIỆU (IndexedDB – lưu ngay trong trình duyệt) ---------- */
-// sections (mục), questions (câu hỏi), media (ảnh/âm thanh/video, nạp khi cần để đỡ tốn bộ nhớ),
-// attempts + answers (lịch sử làm bài), speaking + sresults (mục luyện phát âm và kết quả).
-const STORES = ['sections', 'questions', 'media', 'attempts', 'answers', 'speaking', 'sresults'];
+// Các bảng giống phần mềm trên máy tính: sections (mục), questions (câu hỏi), attempts (lần làm bài),
+// answers (kết quả từng câu), và media (ảnh/âm thanh/video, nạp khi cần để đỡ tốn bộ nhớ).
+const STORES = ['sections', 'questions', 'media', 'attempts', 'answers'];
 const IDB = {
   db: null,
   open() {
     return new Promise((res, rej) => {
-      const r = indexedDB.open('baitracnghiem', 2);       // v2 thêm bảng phát âm; dữ liệu v1 được giữ nguyên
-      r.onupgradeneeded = () => STORES.forEach(s => { if (!r.result.objectStoreNames.contains(s)) r.result.createObjectStore(s, {keyPath: 'id'}); });
+      const r = indexedDB.open('baitracnghiem', 1);
+      r.onupgradeneeded = () => STORES.forEach(s => r.result.createObjectStore(s, {keyPath: 'id'}));
       r.onsuccess = () => { this.db = r.result; res(); };
       r.onerror = () => rej(r.error);
     });
@@ -335,10 +234,9 @@ const IDB = {
 };
 
 /* ---------- 4. DỮ LIỆU TRONG BỘ NHỚ + THỐNG KÊ ---------- */
-const S = {sections: [], questions: [], attempts: [], answers: [], speaking: [], sresults: [], next: {}};
-const MEM = ['sections', 'questions', 'attempts', 'answers', 'speaking', 'sresults'];
+const S = {sections: [], questions: [], attempts: [], answers: [], next: {}};
 async function loadAll() {
-  for (const st of MEM) {
+  for (const st of ['sections', 'questions', 'attempts', 'answers']) {
     S[st] = (await IDB.all(st)).sort((a, b) => a.id - b.id);
     S.next[st] = S[st].reduce((m, o) => Math.max(m, o.id), 0) + 1;
   }
@@ -358,19 +256,17 @@ async function removeMany(store, pred) {
 async function addMedia(blob, ext) { const id = S.next.media++; await IDB.put('media', {id, blob, ext}); return id; }
 const getMedia = id => (id ? IDB.get('media', id) : Promise.resolve(null));
 const mediaIdsOf = q => MEDIA_KINDS.map(([k]) => q[k]).filter(Boolean);
-const findSection = name => S.sections.find(s => s.name.toLowerCase() === String(name).trim().toLowerCase());
 
 async function addSection(name) {
   name = (name || '').trim();
   if (!name) throw new Error('Tên mục không được để trống.');
-  if (findSection(name)) throw new Error('Đã có mục với tên này.');
+  if (S.sections.some(s => s.name.toLowerCase() === name.toLowerCase())) throw new Error('Đã có mục với tên này.');
   return put('sections', {name, created_at: nowStr()});
 }
 async function renameSection(sec, name) {
   name = (name || '').trim();
   if (!name) throw new Error('Tên mục không được để trống.');
-  const other = findSection(name);
-  if (other && other.id !== sec.id) throw new Error('Đã có mục với tên này.');
+  if (S.sections.some(s => s.id !== sec.id && s.name.toLowerCase() === name.toLowerCase())) throw new Error('Đã có mục với tên này.');
   sec.name = name; await put('sections', sec);
 }
 async function deleteQuestions(pred) {
@@ -380,25 +276,15 @@ async function deleteQuestions(pred) {
   const med = qs.flatMap(mediaIdsOf);
   if (med.length) await IDB.del('media', med);
 }
-async function deleteSpeaking(pred) {
-  const its = S.speaking.filter(pred), ids = new Set(its.map(x => x.id));
-  await removeMany('sresults', r => ids.has(r.item_id));
-  await removeMany('speaking', x => ids.has(x.id));
-  const med = its.map(x => x.audio).filter(Boolean);
-  if (med.length) await IDB.del('media', med);
-}
 async function deleteSection(id) {
   await deleteQuestions(q => q.section_id === id);
-  await deleteSpeaking(x => x.section_id === id);
   await removeMany('attempts', a => a.section_id === id);
   await removeMany('sections', s => s.id === id);
 }
-async function resetHistory(sid) {                   // xóa lịch sử trắc nghiệm + phát âm của mục (giữ nguyên câu hỏi)
+async function resetHistory(sid) {
   const ids = new Set(S.questions.filter(q => q.section_id === sid).map(q => q.id));
-  const sp = new Set(S.speaking.filter(x => x.section_id === sid).map(x => x.id));
   await removeMany('answers', a => ids.has(a.question_id));
   await removeMany('attempts', a => a.section_id === sid);
-  await removeMany('sresults', r => sp.has(r.item_id));
 }
 async function recordAttempt(sectionId, total, results) {
   const att = await put('attempts', {section_id: sectionId, taken_at: nowStr(), total});
@@ -444,36 +330,17 @@ function dailyIds() {
   return S.questions.filter(q => q.created_at.slice(0, 10) < today && (!last.has(q.id) || last.get(q.id) === 0))
     .sort((a, b) => a.section_id - b.section_id || a.id - b.id).map(q => q.id);
 }
-// Thống kê phát âm: mỗi mục -> {p: số lần ĐẠT, f: số lần CHƯA ĐẠT, best, last}
-function speakingStats(sid) {
-  const ids = new Set(S.speaking.filter(x => x.section_id === sid).map(x => x.id)), m = new Map();
-  for (const r of S.sresults) {
-    if (!ids.has(r.item_id)) continue;
-    let e = m.get(r.item_id);
-    if (!e) { e = {p: 0, f: 0, best: null, last: null}; m.set(r.item_id, e); }
-    if (r.score >= PRONUNCIATION_PASS) e.p++; else e.f++;
-    e.best = e.best == null ? r.score : Math.max(e.best, r.score);
-    e.last = r.score;
-  }
-  return m;
-}
 
 /* ---------- 5. HỘP THOẠI ---------- */
-let modalCount = 0;
 function openModal(title, body, foot, opts = {}) {
   const overlay = h('div', {class: 'overlay'});
-  const box = h('div', {class: 'modal' + (opts.wide ? ' wide' : '') + (opts.full ? ' full' : ''), role: 'dialog', 'aria-modal': 'true'},
-    h('h3', {}, title), h('div', {class: 'mbody'}, body), foot && h('div', {class: 'mfoot'}, foot));
+  const box = h('div', {class: 'modal' + (opts.wide ? ' wide' : ''), role: 'dialog', 'aria-modal': 'true'},
+    h('h3', {}, title), h('div', {}, body), foot && h('div', {class: 'mfoot'}, foot));
   overlay.append(box);
   const onKey = e => { if (e.key === 'Escape') api.close(); };
-  const api = {close(v) {
-    document.removeEventListener('keydown', onKey); overlay.remove();
-    if (--modalCount <= 0) { modalCount = 0; document.body.classList.remove('noscroll'); }
-    if (opts.onClose) opts.onClose(v);
-  }};
+  const api = {close(v) { document.removeEventListener('keydown', onKey); overlay.remove(); if (opts.onClose) opts.onClose(v); }};
   if (!opts.sticky) overlay.addEventListener('mousedown', e => { if (e.target === overlay) api.close(); });
   document.addEventListener('keydown', onKey);
-  modalCount++; document.body.classList.add('noscroll');
   document.body.append(overlay);
   return api;
 }
@@ -499,173 +366,35 @@ function infoBox(title, nodes) {
     const m = openModal(title, nodes, [h('button', {class: 'btn primary', onclick: () => m.close()}, 'Đóng')], {onClose: () => res()});
   });
 }
-// Tấm hành động (bottom sheet): danh sách nút lớn, dễ bấm bằng ngón tay
-function sheet(title, entries) {
-  const m = openModal(title, h('div', {class: 'sheet'}, entries.map(e =>
-    h('button', {class: 'btn' + (e.danger ? ' danger' : ''), onclick: () => { m.close(); e.run(); }}, e.label))),
-    [h('button', {class: 'btn', onclick: () => m.close()}, 'Đóng')]);
-}
 
-/* ---------- 6. THUẬT TOÁN: ĐỌC VĂN BẢN THÔ + SO SÁNH PHÁT ÂM ---------- */
-// ----- 6a. Đọc văn bản thô thành các câu hỏi (cùng quy ước với phần mềm trên máy tính) -----
-const HEADER_RE = /^#\s+(.+)$/u;                                              // "# Tên mục"
-const OPT_RE = /^(\*?)\s*([A-Da-d])\s*[.):：]\s*(.*)$/u;                      // "*A. nội dung" (* = đáp án đúng)
-const ANS_RE = /^(?:đáp\s*án(?:\s*đúng)?|dap\s*an(?:\s*dung)?|answer)\s*[:：=]\s*\(?([A-Da-d])\)?\s*\.?$/iu;   // "Đáp án: B"
-const MEDIA_RE = /^(ảnh|anh|hình|hinh|image|âm\s*thanh|am\s*thanh|audio|video)\s*[:：]\s*(.+)$/iu;   // dòng đường dẫn file
-const NEWQ_RE = /^(?:câu|cau|question)\s*\d+\s*[.):：]/iu;                    // "Câu 2." (tự tách câu)
-const QNUM_RE = /^(?:câu|cau|question|q)?\s*\d+\s*[.):：](?!\d)\s*/iu;         // bỏ số thứ tự đầu câu
-
-function parseBlock(lines, number, section) {
-  const item = {block: number, section: section || '', text: '', opts: [], correct: null, error: '', ignored: 0};
-  const qLines = [], opts = [], stars = [];
-  let answer = null;
-  for (const line of lines) {
-    let m = ANS_RE.exec(line);
-    if (m) { answer = LETTERS.indexOf(m[1].toUpperCase()); continue; }
-    m = MEDIA_RE.exec(line);
-    if (m) { item.ignored++; continue; }              // bản web gắn file bằng nút nên bỏ qua dòng đường dẫn
-    m = OPT_RE.exec(line);
-    if (m && opts.length < 4 && m[2].toUpperCase() === LETTERS[opts.length]) {
-      opts.push(m[3].trim());
-      if (m[1]) stars.push(opts.length - 1);          // có dấu * phía trước = đáp án đúng
-    } else if (opts.length) opts[opts.length - 1] = (opts[opts.length - 1] + ' ' + line).trim();   // dòng nối tiếp đáp án trước
-    else qLines.push(line);
-  }
-  const text = qLines.join('\n').trim().replace(QNUM_RE, '').trim();
-  item.text = text; item.opts = opts;
-  if (!opts.length) item.error = 'Không thấy đáp án A–D, đoạn này bị bỏ qua';
-  else if (!text) item.error = 'Thiếu nội dung câu hỏi';
-  else if (opts.length < 4) item.error = `Mới có ${opts.length} đáp án, cần đủ A, B, C, D`;
-  else if (opts.some(o => !o)) item.error = 'Có đáp án bị để trống';
-  else if (stars.length > 1) item.error = 'Có nhiều hơn một đáp án đánh dấu *';
-  else if (stars.length && answer !== null && stars[0] !== answer) item.error = 'Dấu * và dòng “Đáp án” không khớp nhau';
-  else if (!stars.length && answer === null) item.error = 'Chưa đánh dấu đáp án đúng (dùng * hoặc dòng “Đáp án: B”)';
-  else item.correct = stars.length ? stars[0] : answer;
-  return item;
-}
-function parseRawText(text) {
-  text = text.replace(/\r\n?/g, '\n').replace(/\u00a0/g, ' ').replace(/\ufeff/g, '');
-  const items = [], block = [];
-  let section = '', count = 0;
-  const flush = () => { if (block.length) { count++; items.push(parseBlock(block.slice(), count, section)); block.length = 0; } };
-  for (const raw of text.split('\n')) {
-    const line = raw.trim();
-    if (!line) { flush(); continue; }                // dòng trống = hết một câu
-    const m = HEADER_RE.exec(line);
-    if (m) { flush(); section = m[1].trim(); continue; }
-    if (NEWQ_RE.test(line) && block.some(l => OPT_RE.test(l))) flush();   // gặp "Câu N." mới dù quên dòng trống
-    block.push(line);
-  }
-  flush();
-  return items;
-}
-
-// ----- 6b. So sánh từng từ (cài đặt lại thuật toán SequenceMatcher của Python difflib để kết quả khớp bản máy tính) -----
-function matchingBlocks(a, b) {
-  const b2j = new Map();
-  b.forEach((x, j) => { if (!b2j.has(x)) b2j.set(x, []); b2j.get(x).push(j); });
-  function longest(alo, ahi, blo, bhi) {
-    let besti = alo, bestj = blo, bestsize = 0, j2len = new Map();
-    for (let i = alo; i < ahi; i++) {
-      const nj = new Map();
-      for (const j of b2j.get(a[i]) || []) {
-        if (j < blo) continue;
-        if (j >= bhi) break;
-        const k = (j2len.get(j - 1) || 0) + 1;
-        nj.set(j, k);
-        if (k > bestsize) { besti = i - k + 1; bestj = j - k + 1; bestsize = k; }
-      }
-      j2len = nj;
-    }
-    return [besti, bestj, bestsize];
-  }
-  const queue = [[0, a.length, 0, b.length]], found = [];
-  while (queue.length) {
-    const [alo, ahi, blo, bhi] = queue.pop(), [i, j, k] = longest(alo, ahi, blo, bhi);
-    if (k) {
-      found.push([i, j, k]);
-      if (alo < i && blo < j) queue.push([alo, i, blo, j]);
-      if (i + k < ahi && j + k < bhi) queue.push([i + k, ahi, j + k, bhi]);
-    }
-  }
-  found.sort((x, y) => x[0] - y[0] || x[1] - y[1] || x[2] - y[2]);
-  const merged = [];
-  let i1 = 0, j1 = 0, k1 = 0;
-  for (const [i2, j2, k2] of found) {
-    if (i1 + k1 === i2 && j1 + k1 === j2) k1 += k2;
-    else { if (k1) merged.push([i1, j1, k1]); i1 = i2; j1 = j2; k1 = k2; }
-  }
-  if (k1) merged.push([i1, j1, k1]);
-  merged.push([a.length, b.length, 0]);
-  return merged;
-}
-function opcodes(a, b) {
-  const ops = []; let i = 0, j = 0;
-  for (const [ai, bj, size] of matchingBlocks(a, b)) {
-    const tag = i < ai && j < bj ? 'replace' : i < ai ? 'delete' : j < bj ? 'insert' : '';
-    if (tag) ops.push([tag, i, ai, j, bj]);
-    i = ai + size; j = bj + size;
-    if (size) ops.push(['equal', ai, i, bj, j]);
-  }
-  return ops;
-}
-function similarity(x, y) {                          // tỉ lệ giống nhau của hai chuỗi, từ 0 đến 1
-  const a = Array.from(x), b = Array.from(y), T = a.length + b.length;
-  if (!T) return 1;
-  return 2 * matchingBlocks(a, b).reduce((s, blk) => s + blk[2], 0) / T;
-}
-const wordsOf = text => (String(text).normalize('NFC').toLowerCase().replace(/’/g, "'").match(/[\p{L}\p{N}_']+/gu) || []);
-// Mỗi từ cần đọc được xếp vào: "ok" đúng (1 điểm) | "close" gần đúng (0,5) | "wrong" nghe thành từ khác (0) | "missing" không nghe thấy (0)
-function comparePronunciation(target, heard) {
-  const t = wordsOf(target), hw = wordsOf(heard), words = [];
-  for (const [tag, i1, i2, j1, j2] of opcodes(t, hw)) {
-    if (tag === 'equal') t.slice(i1, i2).forEach(w => words.push({w, st: 'ok', got: w}));
-    else if (tag === 'delete') t.slice(i1, i2).forEach(w => words.push({w, st: 'missing', got: ''}));
-    else if (tag === 'replace') {
-      const exp = t.slice(i1, i2), got = hw.slice(j1, j2);
-      exp.forEach((w, k) => {
-        if (k < got.length) words.push({w, st: similarity(w, got[k]) >= CLOSE_SIMILARITY ? 'close' : 'wrong', got: got[k]});
-        else words.push({w, st: 'missing', got: ''});
-      });
-    }                                                // 'insert': máy nghe thêm từ thừa -> bỏ qua
-  }
-  const pts = {ok: 1, close: 0.5, wrong: 0, missing: 0};
-  const score = t.length ? Math.round(words.reduce((s, x) => s + pts[x.st], 0) * 1000 / t.length) / 10 : 0;
-  return {score, words};
-}
-
-/* ---------- 7. XUẤT / NHẬP GÓI .zip ----------
+/* ---------- 6. XUẤT / NHẬP GÓI .zip ----------
    Gói gồm: data.json + thư mục media/. Cùng định dạng với phần mềm trên máy tính,
-   nên có thể chuyển dữ liệu qua lại giữa máy tính và web (kể cả mục luyện phát âm). */
+   nên có thể chuyển dữ liệu qua lại giữa máy tính và web. */
 async function exportPack(sectionIds) {
   const secs = S.sections.filter(s => !sectionIds || sectionIds.includes(s.id)).sort(byName);
   if (!secs.length) { toast('Chưa có mục nào để xuất.'); return; }
   const zip = new JSZip(), data = {format: PACK_FORMAT, version: PACK_VERSION, exported_at: nowStr(), sections: []};
-  let nq = 0, ns = 0, nm = 0;
-  const addFile = async id => {                      // thêm một file media vào gói, trả về tên trong gói
-    const rec = await getMedia(id);
-    if (!rec) return '';
-    const name = `m${++nm}.${rec.ext}`;
-    zip.file('media/' + name, rec.blob);
-    return name;
-  };
+  let nq = 0, nm = 0;
   for (const s of secs) {
-    const questions = [], speaking = [];
+    const questions = [];
     for (const q of S.questions.filter(x => x.section_id === s.id)) {
       const item = {text: q.text, options: q.opts.slice(), correct: q.correct, image: '', audio: '', video: '', created_at: q.created_at};
-      for (const [k] of MEDIA_KINDS) item[k] = await addFile(q[k]);
+      for (const [k] of MEDIA_KINDS) {
+        const rec = await getMedia(q[k]);
+        if (!rec) continue;
+        const name = `m${++nm}.${rec.ext}`;
+        zip.file('media/' + name, rec.blob);
+        item[k] = name;
+      }
       questions.push(item); nq++;
     }
-    for (const x of S.speaking.filter(y => y.section_id === s.id)) {
-      speaking.push({text: x.text, lang: x.lang, audio: await addFile(x.audio)}); ns++;
-    }
-    data.sections.push({name: s.name, questions, speaking});
+    data.sections.push({name: s.name, questions, speaking: []});
   }
   zip.file('data.json', JSON.stringify(data, null, 1));
   const blob = await zip.generateAsync({type: 'blob', compression: 'DEFLATE'});
   const d = nowStr().replace(/[-: ]/g, '');
-  await deliver(blob, `BaiTracNghiem_${d.slice(0, 8)}_${d.slice(8, 12)}.zip`);
-  return {sections: secs.length, questions: nq, speaking: ns, media: nm};
+  download(blob, `BaiTracNghiem_${d.slice(0, 8)}_${d.slice(8, 12)}.zip`);
+  return {sections: secs.length, questions: nq, media: nm};
 }
 
 async function importPack(file) {
@@ -678,75 +407,66 @@ async function importPack(file) {
   if (!data || data.format !== PACK_FORMAT) throw new Error('File không phải gói bài trắc nghiệm hợp lệ.');
   if ((data.version | 0) > PACK_VERSION) throw new Error('Gói được tạo bởi phiên bản mới hơn. Hãy cập nhật ứng dụng.');
   const st = {sectionsNew: 0, added: 0, duplicated: 0, invalid: 0, mediaMissing: 0, speaking: 0};
-  const takeMedia = async name => {                  // chép một file đính kèm từ gói vào kho, trả về id (0 nếu thiếu / không hợp lệ)
-    name = String(name || '');
-    if (!name) return 0;
-    const base = name.split('/').pop().split('\\').pop(), ext = extOf(base), f = zip.file('media/' + base);
-    if (!f || !MIME[ext]) { st.mediaMissing++; return 0; }
-    return addMedia(new Blob([await f.async('arraybuffer')], {type: MIME[ext]}), ext);
-  };
   for (const sec of data.sections || []) {
     const name = String(sec.name || '').trim();
     if (!name) continue;
-    let section = findSection(name);
+    let section = S.sections.find(s => s.name.toLowerCase() === name.toLowerCase());
     if (!section) { section = await put('sections', {name, created_at: nowStr()}); st.sectionsNew++; }
+    st.speaking += (sec.speaking || []).length;
     for (const q of sec.questions || []) {
       const text = String(q.text || '').trim(), opts = (q.options || []).map(o => String(o).trim()), correct = q.correct;
       if (!text || opts.length !== 4 || opts.some(o => !o) || ![0, 1, 2, 3].includes(correct)) { st.invalid++; continue; }
       if (S.questions.some(x => x.section_id === section.id && x.text === text)) { st.duplicated++; continue; }
       const ids = {};
-      for (const [k] of MEDIA_KINDS) ids[k] = await takeMedia(q[k]);
+      for (const [k] of MEDIA_KINDS) {
+        ids[k] = 0;
+        const nm = String(q[k] || '');
+        if (!nm) continue;
+        const base = nm.split('/').pop().split('\\').pop(), ext = extOf(base), f = zip.file('media/' + base);
+        if (!f || !MIME[ext]) { st.mediaMissing++; continue; }
+        ids[k] = await addMedia(new Blob([await f.async('arraybuffer')], {type: MIME[ext]}), ext);
+      }
       const created = /^\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}$/.test(q.created_at || '') ? q.created_at : nowStr();
       await put('questions', {section_id: section.id, text, opts, correct, ...ids, created_at: created});
       st.added++;
     }
-    for (const x of sec.speaking || []) {
-      const text = String(x.text || '').trim();
-      if (!text || S.speaking.some(y => y.section_id === section.id && y.text === text)) continue;
-      const lang = LANG_NAMES[x.lang] ? x.lang : (String(x.lang || '') || SPEECH_DEFAULT_LANG);
-      await put('speaking', {section_id: section.id, text, lang, audio: await takeMedia(x.audio), created_at: nowStr()});
-      st.speaking++;
-    }
   }
   return st;
 }
+
 function importUI() {
   pickFile('.zip,application/zip', f => guard(async () => {
     toast('Đang nhập...');
     const st = await importPack(f);
-    $('#toast').classList.remove('show');
     render();
     const lines = [`Đã thêm ${st.added} câu hỏi.`];
     if (st.sectionsNew) lines.push(`Đã tạo ${st.sectionsNew} mục mới.`);
-    if (st.speaking) lines.push(`Đã thêm ${st.speaking} mục luyện phát âm.`);
     if (st.duplicated) lines.push(`Bỏ qua ${st.duplicated} câu đã có sẵn (trùng nội dung).`);
     if (st.invalid) lines.push(`Bỏ qua ${st.invalid} câu bị lỗi dữ liệu.`);
     if (st.mediaMissing) lines.push(`${st.mediaMissing} file đính kèm bị thiếu hoặc không hỗ trợ.`);
+    if (st.speaking) lines.push(`${st.speaking} mục luyện phát âm chưa được hỗ trợ trên bản web nên không nhập.`);
     await infoBox('Nhập gói hoàn tất', lines.map(l => h('p', {}, l)));
   }));
 }
-function exportUI(only) {
+function exportUI() {
   if (!S.sections.length) { toast('Chưa có mục nào để xuất.'); return; }
-  const boxes = S.sections.slice().sort(byName).map(s => ({s, cb: h('input', {type: 'checkbox', checked: !only || only === s.id})}));
+  const boxes = S.sections.slice().sort(byName).map(s => ({s, cb: h('input', {type: 'checkbox', checked: true})}));
   const m = openModal('Xuất gói bài trắc nghiệm', [
     h('p', {class: 'muted'}, 'Chọn các mục cần xuất. File .zip tạo ra dùng được cho phần mềm trên máy tính và bản web.'),
-    h('div', {class: 'checks'}, boxes.map(({s, cb}) => h('label', {}, cb,
-      `${s.name} (${S.questions.filter(q => q.section_id === s.id).length} câu, ${S.speaking.filter(x => x.section_id === s.id).length} phát âm)`)))
+    h('div', {class: 'checks'}, boxes.map(({s, cb}) => h('label', {}, cb, `${s.name} (${S.questions.filter(q => q.section_id === s.id).length} câu)`)))
   ], [
     h('button', {class: 'btn', onclick: () => m.close()}, 'Hủy'),
     h('button', {class: 'btn primary', onclick: () => {
       const ids = boxes.filter(b => b.cb.checked).map(b => b.s.id);
       if (!ids.length) { toast('Hãy chọn ít nhất một mục.'); return; }
       m.close();
-      guard(async () => { const r = await exportPack(ids); if (r) toast(`Đã xuất ${r.sections} mục, ${r.questions} câu, ${r.speaking} phát âm, ${r.media} file đính kèm.`); });
+      guard(async () => { const r = await exportPack(ids); if (r) toast(`Đã xuất ${r.sections} mục, ${r.questions} câu, ${r.media} file đính kèm.`); });
     }}, '📤 Xuất')]);
 }
 
-/* ---------- 8. CÁC MÀN HÌNH ---------- */
-let Q = null, P = null, activeRec = null;              // Q: bài trắc nghiệm đang làm, P: lượt luyện phát âm
+/* ---------- 7. CÁC MÀN HÌNH ---------- */
+let Q = null;                                          // bài đang làm
 const PREF = {shuffleQ: false, shuffleA: false};       // tùy chọn xáo ở trang mục
-let selMode = false;                                   // chế độ "chọn nhiều"
-const selIds = new Set();
 let renderSeq = 0, lastMounted = null;
 
 function mount(node) {
@@ -756,17 +476,12 @@ function mount(node) {
   window.scrollTo(0, keep ? y : 0);
   lastMounted = location.hash;
 }
-function stopListening() { if (activeRec) { const r = activeRec; activeRec = null; r.__stale = true; try { r.abort(); } catch (e) { /* bỏ qua */ } } }
 function render() {
   renderSeq++;
-  stopListening();
-  const hash = location.hash || '#/', m = /^#\/s\/(\d+)(\/speak)?$/.exec(hash);
-  if (m) viewSection(+m[1], m[2] ? 'speak' : 'quiz');
-  else if (hash === '#/quiz') viewQuiz();
-  else if (hash === '#/practice') viewPractice();
-  else viewHome();
+  const hash = location.hash || '#/', m = /^#\/s\/(\d+)$/.exec(hash);
+  if (m) viewSection(+m[1]); else if (hash === '#/quiz') viewQuiz(); else viewHome();
 }
-window.addEventListener('hashchange', () => { selMode = false; selIds.clear(); render(); });
+window.addEventListener('hashchange', render);
 
 const chips = (st, extra) => h('div', {class: 'chips'},
   h('span', {}, `Tổng: ${st.total} câu`), h('span', {class: 'c-red'}, `Sai: ${st.red}`),
@@ -785,15 +500,13 @@ function viewHome() {
           : 'Hôm nay chưa có bài. Hãy thêm câu hỏi vào buổi tối để sáng mai có bài làm!')),
       h('button', {class: 'btn primary', disabled: !daily.length,
         onclick: () => startQuiz({qids: daily, sectionId: null, title: 'Bài hôm nay', shuffleQ: DAILY_SHUFFLE, shuffleA: DAILY_SHUFFLE, back: '#/'})}, '▶ Bắt đầu')),
-    h('div', {class: 'bar'}, h('h2', {}, 'Các mục câu hỏi')),
-    h('div', {class: 'grid2'},
-      h('button', {class: 'btn', onclick: addSectionUI}, '➕ Mục'),
-      h('button', {class: 'btn', onclick: () => openPaste(null)}, '📋 Dán văn bản'),
-      h('button', {class: 'btn', onclick: importUI}, '📥 Nhập gói'),
-      h('button', {class: 'btn', onclick: () => exportUI()}, '📤 Xuất gói')),
+    h('div', {class: 'bar'}, h('h2', {}, 'Các mục câu hỏi'),
+      h('div', {class: 'actions'},
+        h('button', {class: 'btn small', onclick: addSectionUI}, '➕ Mục'),
+        h('button', {class: 'btn small', onclick: importUI}, '📥 Nhập gói'),
+        h('button', {class: 'btn small', onclick: exportUI}, '📤 Xuất gói'))),
     S.sections.length ? S.sections.slice().sort(byName).map(s => h('div', {class: 'card sec'},
       h('a', {class: 'sname', href: '#/s/' + s.id}, s.name), chips(sectionStats(s.id, A)),
-      S.speaking.some(x => x.section_id === s.id) && h('div', {class: 'muted small'}, `🎤 ${S.speaking.filter(x => x.section_id === s.id).length} mục luyện phát âm`),
       h('div', {class: 'actions'},
         h('a', {class: 'btn small primary', href: '#/s/' + s.id}, 'Mở'),
         h('button', {class: 'btn small', onclick: () => renameSectionUI(s)}, 'Đổi tên'),
@@ -809,113 +522,52 @@ async function renameSectionUI(s) {
   if (name != null) guard(async () => { await renameSection(s, name); render(); });
 }
 async function deleteSectionUI(s) {
-  if (await confirmBox(`Xóa mục “${s.name}” cùng TẤT CẢ câu hỏi, mục phát âm và lịch sử làm bài?`, 'Xóa'))
+  if (await confirmBox(`Xóa mục “${s.name}” cùng TẤT CẢ câu hỏi và lịch sử làm bài?`, 'Xóa'))
     guard(async () => { await deleteSection(s.id); render(); });
 }
 
-/* ----- Trang một mục (hai tab: Trắc nghiệm / Phát âm) ----- */
-function viewSection(id, tab) {
+/* ----- Trang một mục ----- */
+function viewSection(id) {
   const sec = S.sections.find(s => s.id === id);
   if (!sec) { location.replace('#/'); return; }
-  const speak = tab === 'speak';
-  const qs = S.questions.filter(q => q.section_id === id), sps = S.speaking.filter(x => x.section_id === id);
-  const toggle = key => { if (selIds.has(key)) selIds.delete(key); else selIds.add(key); render(); };
-
-  const topbar = h('div', {class: 'topbar'},
-    h('a', {class: 'iconbtn', href: '#/', 'aria-label': 'Về trang chủ'}, '←'), h('h1', {class: 'ttl'}, sec.name),
-    h('button', {class: 'iconbtn', 'aria-label': 'Tùy chọn khác', onclick: () => moreSheet(sec)}, '⋯'));
-  const tabs = h('div', {class: 'tabs'},
-    h('a', {class: 'tab' + (speak ? '' : ' on'), href: '#/s/' + id}, `Trắc nghiệm (${qs.length})`),
-    h('a', {class: 'tab' + (speak ? ' on' : ''), href: '#/s/' + id + '/speak'}, `Phát âm (${sps.length})`));
-  let body;
-  if (!speak) {
-    const A = answerStats(), st = sectionStats(id, A);
-    const startSec = mode => {
-      const ids = mode === 'all' ? qs.map(q => q.id) : wrongIds(id);
-      if (!ids.length) { toast('Mục này chưa có câu hỏi phù hợp để làm.'); return; }
-      startQuiz({qids: ids, sectionId: mode === 'all' ? id : null, title: mode === 'all' ? sec.name : sec.name + ' – làm lại câu sai',
-        shuffleQ: PREF.shuffleQ, shuffleA: PREF.shuffleA, back: '#/s/' + id});
-    };
-    const rows = qs.map((q, i) => {
-      const e = A.m.get(q.id) || {c: 0, w: 0}, s = statusOf(e.c, e.w);
-      const label = {none: 'Chưa làm', red: `Sai (${e.w} lần)`, yellow: `Lúc đúng lúc sai (${e.c}✓ / ${e.w}✗)`, green: `Đúng (${e.c} lần)`}[s];
-      const icons = MEDIA_KINDS.filter(([k]) => q[k]).map(k => k[3]).join(' ');
-      return h('div', {class: 'qrow ' + s + (selMode && selIds.has(q.id) ? ' picked' : ''), onclick: selMode ? () => toggle(q.id) : null},
-        selMode && h('input', {type: 'checkbox', checked: selIds.has(q.id), tabindex: '-1'}),
-        h('div', {class: 'qnum'}, i + 1),
-        h('div', {class: 'qmain'}, h('div', {class: 'qtext'}, q.text),
-          h('div', {class: 'qmeta'}, `Đáp án đúng: ${LETTERS[q.correct]}${icons ? ' • ' + icons : ''} • ${label}`)),
-        !selMode && h('div', {class: 'qact'},
-          h('button', {class: 'btn small', onclick: () => editQuestion(id, q.id)}, 'Sửa'),
-          h('button', {class: 'btn small danger', onclick: async () => {
-            if (await confirmBox('Xóa câu hỏi này?', 'Xóa')) guard(async () => { await deleteQuestions(x => x.id === q.id); render(); });
-          }}, 'Xóa')));
-    });
-    body = [chips(st, true),
-      h('div', {class: 'grid2'},
-        h('button', {class: 'btn primary', onclick: () => startSec('all')}, '▶ Làm bài'),
-        h('button', {class: 'btn', onclick: () => startSec('wrong')}, '🔁 Làm lại câu sai')),
-      h('div', {class: 'toolbar'},
-        h('label', {}, h('input', {type: 'checkbox', checked: PREF.shuffleQ, onchange: e => { PREF.shuffleQ = e.target.checked; }}), 'Xáo câu hỏi'),
-        h('label', {}, h('input', {type: 'checkbox', checked: PREF.shuffleA, onchange: e => { PREF.shuffleA = e.target.checked; }}), 'Xáo đáp án')),
-      qs.length ? rows : h('div', {class: 'card empty'}, 'Mục này chưa có câu hỏi. Bấm nút “＋” để thêm, dán văn bản, hoặc nhập gói từ máy tính.')];
-  } else {
-    const SM = speakingStats(id), count = {red: 0, yellow: 0, green: 0, none: 0};
-    const rows = sps.map((x, i) => {
-      const e = SM.get(x.id) || {p: 0, f: 0, best: null, last: null}, s = statusOf(e.p, e.f);
-      count[s]++;
-      const label = {none: 'Chưa luyện', red: `Chưa đạt (${e.f} lần)`, yellow: `Lúc đạt lúc chưa (${e.p}✓ / ${e.f}✗)`, green: `Đạt (${e.p} lần)`}[s];
-      const score = e.best == null ? '' : ` • gần nhất ${fmt(e.last)} • cao nhất ${fmt(e.best)}`;
-      return h('div', {class: 'qrow ' + s + (selMode && selIds.has(x.id) ? ' picked' : ''), onclick: selMode ? () => toggle(x.id) : null},
-        selMode && h('input', {type: 'checkbox', checked: selIds.has(x.id), tabindex: '-1'}),
-        h('div', {class: 'qnum'}, i + 1),
-        h('div', {class: 'qmain'}, h('div', {class: 'qtext'}, x.text),
-          h('div', {class: 'qmeta'}, `${LANG_NAMES[x.lang] || x.lang}${x.audio ? ' • 🔊 có mẫu' : ''} • ${label}${score}`)),
-        !selMode && h('div', {class: 'qact'},
-          h('button', {class: 'btn small primary', onclick: () => startPractice(id, sps.map(y => y.id), i)}, '🎤 Luyện'),
-          h('button', {class: 'btn small', onclick: () => editSpeaking(id, x.id)}, 'Sửa'),
-          h('button', {class: 'btn small danger', onclick: async () => {
-            if (await confirmBox('Xóa mục phát âm này cùng lịch sử của nó?', 'Xóa')) guard(async () => { await deleteSpeaking(y => y.id === x.id); render(); });
-          }}, 'Xóa')));
-    });
-    body = [h('div', {class: 'chips'}, h('span', {}, `Tổng: ${sps.length}`), h('span', {class: 'c-red'}, `Chưa đạt: ${count.red}`),
-        h('span', {class: 'c-yellow'}, `Lúc đạt lúc chưa: ${count.yellow}`), h('span', {class: 'c-green'}, `Đạt: ${count.green}`),
-        h('span', {class: 'c-gray'}, `Chưa luyện: ${count.none}`)),
-      h('div', {class: 'muted small', style: {margin: '6px 0'}}, `Điểm từ ${PRONUNCIATION_PASS} trở lên là ĐẠT. Nhận dạng giọng nói cần micro và Internet.`),
-      !SpeechRec && h('div', {class: 'card warn small'}, 'Trình duyệt này chưa hỗ trợ nhận dạng giọng nói. Hãy dùng Chrome, Edge hoặc Safari (iPhone, Mac).'),
-      h('button', {class: 'btn primary', style: {width: '100%', margin: '8px 0'}, onclick: () => {
-        if (!sps.length) { toast('Chưa có mục nào để luyện. Hãy thêm bằng nút “＋”.'); return; }
-        startPractice(id, sps.map(y => y.id), 0);
-      }}, '▶ Kiểm tra tất cả'),
-      sps.length ? rows : h('div', {class: 'card empty'}, 'Chưa có từ / câu luyện phát âm. Bấm nút “＋” để thêm.')];
-  }
-
-  const selBar = selMode && h('div', {class: 'navbar'}, h('div', {class: 'in'},
-    h('span', {class: 'cnt'}, `Đã chọn ${selIds.size}`),
-    speak && h('button', {class: 'btn', disabled: !selIds.size, onclick: () => startPractice(id, sps.filter(x => selIds.has(x.id)).map(x => x.id), 0)}, '🎤 Luyện'),
-    h('button', {class: 'btn danger', disabled: !selIds.size, onclick: async () => {
-      if (!(await confirmBox(`Xóa ${selIds.size} mục đã chọn?`, 'Xóa'))) return;
-      guard(async () => {
-        const ids = new Set(selIds);
-        if (speak) await deleteSpeaking(x => ids.has(x.id)); else await deleteQuestions(q => ids.has(q.id));
-        selMode = false; selIds.clear(); render();
-      });
-    }}, '🗑 Xóa'),
-    h('button', {class: 'btn', onclick: () => { selMode = false; selIds.clear(); render(); }}, 'Xong')));
-  const fab = !selMode && h('button', {class: 'fab', 'aria-label': 'Thêm', onclick: () => sheet('Thêm vào mục', speak
-    ? [{label: '➕ Thêm từ / câu', run: () => editSpeaking(id, null)}]
-    : [{label: '➕ Thêm câu', run: () => editQuestion(id, null)}, {label: '📋 Dán văn bản', run: () => openPaste(id)}])}, '+');
-  mount(h('div', {class: 'wrap'}, topbar, tabs, body, selBar, fab));
-}
-function moreSheet(sec) {
-  sheet(sec.name, [
-    {label: '☑ Chọn nhiều', run: () => { selMode = true; selIds.clear(); render(); }},
-    {label: '📤 Xuất mục này', run: () => exportUI(sec.id)},
-    {label: '✏ Đổi tên mục', run: () => renameSectionUI(sec)},
-    {label: '♻ Xóa lịch sử (trắc nghiệm + phát âm)', danger: true, run: async () => {
-      if (await confirmBox('Xóa toàn bộ lịch sử làm bài, điểm cao nhất và lịch sử phát âm của mục này? (Câu hỏi vẫn được giữ lại)', 'Xóa lịch sử'))
-        guard(async () => { await resetHistory(sec.id); render(); });
-    }}]);
+  const A = answerStats(), st = sectionStats(id, A), qs = S.questions.filter(q => q.section_id === id);
+  const cbQ = h('input', {type: 'checkbox', checked: PREF.shuffleQ, onchange: e => { PREF.shuffleQ = e.target.checked; }});
+  const cbA = h('input', {type: 'checkbox', checked: PREF.shuffleA, onchange: e => { PREF.shuffleA = e.target.checked; }});
+  const startSec = mode => {
+    const ids = mode === 'all' ? qs.map(q => q.id) : wrongIds(id);
+    if (!ids.length) { toast('Mục này chưa có câu hỏi phù hợp để làm.'); return; }
+    startQuiz({qids: ids, sectionId: mode === 'all' ? id : null, title: mode === 'all' ? sec.name : sec.name + ' – làm lại câu sai',
+      shuffleQ: PREF.shuffleQ, shuffleA: PREF.shuffleA, back: '#/s/' + id});
+  };
+  const rows = qs.map((q, i) => {
+    const e = A.m.get(q.id) || {c: 0, w: 0}, s = statusOf(e.c, e.w);
+    const label = {none: 'Chưa làm', red: `Sai (${e.w} lần)`, yellow: `Lúc đúng lúc sai (${e.c}✓ / ${e.w}✗)`, green: `Đúng (${e.c} lần)`}[s];
+    const icons = MEDIA_KINDS.filter(([k]) => q[k]).map(k => k[3]).join(' ');
+    return h('div', {class: 'qrow ' + s},
+      h('div', {class: 'qnum'}, i + 1),
+      h('div', {class: 'qmain'}, h('div', {class: 'qtext'}, q.text),
+        h('div', {class: 'qmeta'}, `Đáp án đúng: ${LETTERS[q.correct]}${icons ? ' • ' + icons : ''} • ${label}`)),
+      h('div', {class: 'qact'},
+        h('button', {class: 'btn small', onclick: () => editQuestion(id, q.id)}, 'Sửa'),
+        h('button', {class: 'btn small danger', onclick: async () => {
+          if (await confirmBox('Xóa câu hỏi này?', 'Xóa')) guard(async () => { await deleteQuestions(x => x.id === q.id); render(); });
+        }}, 'Xóa')));
+  });
+  mount(h('div', {class: 'wrap'},
+    h('div', {class: 'top'}, h('a', {class: 'btn small', href: '#/'}, '← Trang chủ'), h('h1', {}, sec.name)),
+    chips(st, true),
+    h('div', {class: 'toolbar'},
+      h('button', {class: 'btn primary', onclick: () => startSec('all')}, '▶ Làm bài'),
+      h('button', {class: 'btn', onclick: () => startSec('wrong')}, '🔁 Làm lại câu sai'),
+      h('label', {}, cbQ, 'Xáo câu hỏi'), h('label', {}, cbA, 'Xáo đáp án')),
+    h('div', {class: 'toolbar'},
+      h('button', {class: 'btn small', onclick: () => editQuestion(id, null)}, '➕ Thêm câu'),
+      h('button', {class: 'btn small', onclick: () => guard(async () => { const r = await exportPack([id]); if (r) toast(`Đã xuất ${r.questions} câu.`); })}, '📤 Xuất mục này'),
+      h('button', {class: 'btn small', onclick: async () => {
+        if (await confirmBox('Xóa toàn bộ lịch sử làm bài và điểm cao nhất của mục này? (Câu hỏi vẫn được giữ lại)', 'Xóa lịch sử'))
+          guard(async () => { await resetHistory(id); render(); });
+      }}, '♻ Xóa lịch sử')),
+    qs.length ? rows : h('div', {class: 'card empty'}, 'Mục này chưa có câu hỏi. Bấm “➕ Thêm câu” hoặc nhập gói từ máy tính.')));
 }
 
 /* ----- Thêm / sửa câu hỏi ----- */
@@ -940,7 +592,11 @@ function editQuestion(sid, qid) {
   const mediaRows = MEDIA_KINDS.map(([k, label, accept, icon]) => {
     names[k] = h('span', {class: 'muted'}); previews[k] = h('div', {class: 'prev'});
     return h('div', {class: 'mrow'}, h('div', {class: 'mhead'}, h('b', {}, icon + ' ' + label), names[k],
-      h('button', {class: 'btn small', type: 'button', onclick: () => pickFile(accept, f => { const mm = fileToMedia(f); if (mm) { media[k] = mm; paint(k); } })}, 'Chọn...'),
+      h('button', {class: 'btn small', type: 'button', onclick: () => pickFile(accept, f => {
+        const ext = extOf(f.name) || (f.type.split('/')[1] || '');
+        if (!MIME[ext]) { toast('Định dạng .' + (ext || '?') + ' chưa được hỗ trợ.'); return; }
+        media[k] = {blob: new Blob([f], {type: f.type || MIME[ext]}), ext}; paint(k);
+      })}, 'Chọn...'),
       h('button', {class: 'btn small', type: 'button', onclick: () => { media[k] = null; paint(k); }}, 'Bỏ')), previews[k]);
   });
 
@@ -977,181 +633,12 @@ function editQuestion(sid, qid) {
   ], [
     h('button', {class: 'btn', onclick: () => m.close()}, 'Hủy'),
     !q && h('button', {class: 'btn', onclick: () => doSave(true)}, '💾 Lưu & thêm tiếp'),
-    h('button', {class: 'btn primary', onclick: () => doSave(false)}, '💾 Lưu')], {wide: true, full: true, sticky: true, onClose: () => revoke(urls)});
+    h('button', {class: 'btn primary', onclick: () => doSave(false)}, '💾 Lưu')], {wide: true, sticky: true, onClose: () => revoke(urls)});
   MEDIA_KINDS.forEach(([k]) => paint(k));
   setTimeout(() => ta.focus(), 30);
 }
 
-/* ----- Dán văn bản thô: xem trước, gắn ảnh / âm thanh / video cho từng câu, nhập ----- */
-const PASTE_HINT = `Mỗi câu cách nhau MỘT DÒNG TRỐNG: dòng đầu là câu hỏi, rồi 4 dòng A. B. C. D.
-Đáp án đúng: đặt dấu * ở đầu dòng (vd  *B. Thông dịch)  hoặc thêm dòng  Đáp án: B
-Chọn mục ngay trong văn bản bằng dòng  # Tên mục
-Sau khi bấm “Xem trước”: chạm vào câu rồi bấm 🖼 / 🔊 / 🎬 để gắn file.`;
-const PASTE_SAMPLE = `# Tiếng Anh
-
-Câu 1. "Apple" nghĩa là gì?
-*A. Quả táo
-B. Quả cam
-C. Quả chuối
-D. Quả nho
-
-Câu 2. Từ nào là động từ?
-A. Table
-B. Happy
-C. Run
-D. Blue
-Đáp án: C
-`;
-function openPaste(defaultSid) {
-  const extra = new Map();                              // {nội dung câu: {image, audio, video}} – file gắn bằng nút
-  const picked = new Set();                             // các khối đang được chọn trong danh sách xem trước
-  let items = [];
-  const secInput = h('input', {type: 'text', list: 'paste-secs', placeholder: 'Chọn hoặc gõ tên mục mới', value: defaultSid ? (S.sections.find(s => s.id === defaultSid) || {}).name || '' : ''});
-  const secList = h('datalist', {id: 'paste-secs'}, S.sections.slice().sort(byName).map(s => h('option', {value: s.name})));
-  const ta = h('textarea', {rows: 8, placeholder: 'Dán các câu hỏi vào đây...'});
-  const dup = h('input', {type: 'checkbox', checked: SKIP_DUP_DEFAULT});
-  const count = h('b', {}), list = h('div', {}), attachBar = h('div', {class: 'toolbar', style: {display: 'none'}});
-
-  const collect = () => {
-    const def = secInput.value.trim(), out = parseRawText(ta.value);
-    for (const it of out) {
-      if (!it.section) it.section = def;
-      if (!it.error && !it.section) it.error = 'Chưa chọn mục (chọn ở ô phía trên hoặc thêm dòng “# Tên mục”)';
-    }
-    return out;
-  };
-  function preview() {
-    items = collect();
-    const blocks = new Set(items.map(i => i.block));
-    [...picked].forEach(b => { if (!blocks.has(b)) picked.delete(b); });
-    list.replaceChildren();
-    let ok = 0;
-    for (const it of items) {
-      const ex = extra.get(it.text) || {};
-      const icons = MEDIA_KINDS.filter(([k]) => ex[k]).map(k => k[3]).join(' ');
-      if (!it.error) ok++;
-      list.append(h('div', {class: 'pitem ' + (it.error ? 'bad' : 'ok') + (picked.has(it.block) ? ' picked' : ''),
-        onclick: it.error ? null : () => { if (picked.has(it.block)) picked.delete(it.block); else picked.add(it.block); preview(); }},
-        !it.error && h('input', {type: 'checkbox', checked: picked.has(it.block), tabindex: '-1'}),
-        h('div', {class: 'qmain'},
-          h('div', {class: 'qtext'}, it.text || '(trống)'),
-          h('div', {class: 'qmeta'}, it.error ? '❌ ' + it.error : `✔ Hợp lệ • Mục: ${it.section} • Đúng: ${LETTERS[it.correct]}${icons ? ' • ' + icons : ''}${it.ignored ? ' • (bỏ qua dòng đường dẫn file, hãy gắn bằng nút)' : ''}`))));
-    }
-    count.textContent = items.length ? `Hợp lệ: ${ok}  |  Lỗi: ${items.length - ok}` : '';
-    attachBar.style.display = ok ? 'flex' : 'none';
-    return items;
-  }
-  const targets = () => items.filter(it => !it.error && picked.has(it.block));
-  function attach(kind, label, accept) {
-    if (!items.length) { toast('Hãy bấm “🔍 Xem trước” để máy nhận diện câu hỏi trước.'); return; }
-    const tg = targets();
-    if (!tg.length) { toast('Hãy chạm chọn một hoặc nhiều câu hợp lệ (dòng xanh) trong danh sách.'); return; }
-    pickFiles(accept, true, files => {
-      const sorted = files.slice().sort(naturalCmp);
-      let pairs;
-      if (sorted.length === 1) pairs = tg.map(it => [it, sorted[0]]);                // 1 file -> gắn cho mọi câu đang chọn
-      else if (sorted.length === tg.length) pairs = tg.map((it, i) => [it, sorted[i]]);   // nhiều file -> gắn lần lượt theo thứ tự tên
-      else { toast(`Bạn chọn ${sorted.length} file nhưng đang chọn ${tg.length} câu. Hãy chọn 1 file hoặc số file bằng số câu.`); return; }
-      const media = new Map();
-      for (const [, f] of pairs) if (!media.has(f)) { const mm = fileToMedia(f); if (!mm) return; media.set(f, mm); }
-      for (const [it, f] of pairs) extra.set(it.text, {...(extra.get(it.text) || {}), [kind]: media.get(f)});
-      preview();
-    });
-  }
-  attachBar.append(
-    h('button', {class: 'btn small', onclick: () => { items.filter(i => !i.error).forEach(i => picked.add(i.block)); preview(); }}, '☑ Chọn tất cả'),
-    ...MEDIA_KINDS.map(([k, label, accept, icon]) => h('button', {class: 'btn small', onclick: () => attach(k, label, accept)}, icon)),
-    h('button', {class: 'btn small', onclick: () => {
-      const tg = targets();
-      if (!tg.length) { toast('Hãy chạm chọn các câu cần bỏ đính kèm.'); return; }
-      tg.forEach(it => extra.set(it.text, {image: null, audio: null, video: null})); preview();
-    }}, '✖ Bỏ file'));
-
-  async function doImport() {
-    const all = preview();
-    if (!all.length) { toast('Hãy dán hoặc gõ câu hỏi vào ô văn bản.'); return; }
-    const good = all.filter(i => !i.error), bad = all.length - good.length;
-    if (!good.length) { toast('Không có câu nào hợp lệ. Xem lý do ở từng dòng để sửa.'); return; }
-    if (bad && !(await confirmBox(`Có ${bad} khối bị lỗi và sẽ bị bỏ qua. Vẫn nhập ${good.length} câu hợp lệ?`, 'Vẫn nhập'))) return;
-    await guard(async () => {
-      const newSecs = []; let added = 0, duplicated = 0;
-      for (const it of good) {
-        let sec = findSection(it.section);
-        if (!sec) { sec = await addSection(it.section); newSecs.push(sec.name); }
-        if (dup.checked && S.questions.some(q => q.section_id === sec.id && q.text === it.text)) { duplicated++; continue; }
-        const ex = extra.get(it.text) || {}, ids = {};
-        for (const [k] of MEDIA_KINDS) ids[k] = ex[k] ? await addMedia(ex[k].blob, ex[k].ext) : 0;
-        await put('questions', {section_id: sec.id, text: it.text, opts: it.opts, correct: it.correct, ...ids, created_at: nowStr()});
-        added++;
-      }
-      m.close(); render();
-      const lines = [`Đã thêm ${added} câu hỏi.`];
-      if (newSecs.length) lines.push('Đã tạo mục mới: ' + newSecs.join(', '));
-      if (duplicated) lines.push(`Bỏ qua ${duplicated} câu trùng.`);
-      if (bad) lines.push(`Bỏ qua ${bad} khối bị lỗi.`);
-      await infoBox('Hoàn tất', lines.map(l => h('p', {}, l)));
-    });
-  }
-  const m = openModal('Thêm câu hỏi bằng cách dán văn bản', [
-    h('label', {}, h('b', {}, 'Thêm vào mục')), secInput, secList,
-    h('details', {}, h('summary', {}, 'Cách viết văn bản'), h('pre', {class: 'hint'}, PASTE_HINT)),
-    h('div', {class: 'toolbar'},
-      h('button', {class: 'btn small', onclick: async () => {
-        try { ta.value += await navigator.clipboard.readText(); preview(); } catch (e) { toast('Hãy nhấn giữ vào ô văn bản và chọn “Dán”.'); }
-      }}, '📋 Dán'),
-      h('button', {class: 'btn small', onclick: () => { ta.value += PASTE_SAMPLE; }}, '📝 Chèn ví dụ'),
-      h('button', {class: 'btn small', onclick: () => { ta.value = ''; items = []; picked.clear(); preview(); }}, '🧹 Xóa hết')),
-    ta,
-    h('div', {class: 'toolbar'}, h('button', {class: 'btn primary small', onclick: preview}, '🔍 Xem trước'),
-      h('label', {class: 'small'}, dup, 'Bỏ qua câu trùng'), count),
-    attachBar, list
-  ], [
-    h('button', {class: 'btn', onclick: () => m.close()}, 'Hủy'),
-    h('button', {class: 'btn primary', onclick: doImport}, '✅ Nhập vào')], {wide: true, full: true, sticky: true});
-}
-
-/* ----- Thêm / sửa mục luyện phát âm ----- */
-function editSpeaking(sid, iid) {
-  const it = iid ? S.speaking.find(x => x.id === iid) : null, urls = [];
-  let audio = it && it.audio ? {id: it.audio} : null;   // null | {id} | {blob, ext}
-  const ta = h('textarea', {rows: 6, placeholder: it ? 'Nội dung cần đọc' : 'Mỗi dòng là một từ hoặc câu cần luyện'});
-  if (it) ta.value = it.text;
-  const sel = h('select', {}, SPEECH_LANGS.map(([n, c]) => h('option', {value: c, selected: c === (it ? it.lang : SPEECH_DEFAULT_LANG)}, n)));
-  const nameLbl = h('span', {class: 'muted'}), prev = h('div', {class: 'prev'});
-  async function paint() {
-    prev.replaceChildren(); nameLbl.textContent = audio ? (audio.id ? '✔ đã lưu' : '✔ đã chọn') : '(không có)';
-    if (!audio) return;
-    const blob = audio.blob || ((await getMedia(audio.id)) || {}).blob;
-    if (blob) prev.append(h('audio', {controls: true, src: urlOf(blob, urls)}));
-  }
-  const save = async () => {
-    const lines = ta.value.split('\n').map(l => l.trim()).filter(Boolean);
-    if (!lines.length) { toast('Hãy nhập nội dung cần đọc.'); return; }
-    if (it && lines.length > 1) { toast('Khi sửa chỉ nhập một dòng.'); return; }
-    if (lines.length > 1 && audio) { toast('File nghe mẫu chỉ gắn khi thêm 1 mục. Hãy bấm “Bỏ” hoặc thêm từng mục.'); return; }
-    await guard(async () => {
-      const audioId = audio ? (audio.id || await addMedia(audio.blob, audio.ext)) : 0;
-      if (it && it.audio && it.audio !== audioId) await IDB.del('media', it.audio);
-      for (const line of lines) {
-        if (it) Object.assign(it, {text: line, lang: sel.value, audio: audioId});
-        await put('speaking', it || {section_id: sid, text: line, lang: sel.value, audio: audioId, created_at: nowStr()});
-      }
-      m.close(); render();
-    });
-  };
-  const m = openModal(it ? 'Sửa nội dung phát âm' : 'Thêm từ / câu luyện phát âm', [
-    h('label', {}, h('b', {}, it ? 'Nội dung cần đọc' : 'Nhập từ / câu cần đọc (mỗi dòng là một mục)')), ta,
-    h('p', {style: {margin: '12px 0 4px'}}, h('b', {}, 'Ngôn ngữ nhận dạng')), sel,
-    h('div', {class: 'mrow'}, h('div', {class: 'mhead'}, h('b', {}, '🔊 Nghe mẫu'), nameLbl,
-      h('button', {class: 'btn small', type: 'button', onclick: () => pickFile('audio/*', f => { const mm = fileToMedia(f); if (mm) { audio = mm; paint(); } })}, 'Chọn...'),
-      h('button', {class: 'btn small', type: 'button', onclick: () => { audio = null; paint(); }}, 'Bỏ')), prev),
-    h('p', {class: 'muted small'}, 'File âm thanh mẫu không bắt buộc, chỉ gắn được khi thêm 1 mục.')
-  ], [h('button', {class: 'btn', onclick: () => m.close()}, 'Hủy'), h('button', {class: 'btn primary', onclick: save}, '💾 Lưu')],
-  {wide: true, full: true, sticky: true, onClose: () => revoke(urls)});
-  paint(); setTimeout(() => ta.focus(), 30);
-}
-
-/* ----- Làm bài trắc nghiệm ----- */
+/* ----- Làm bài ----- */
 function startQuiz(o) {
   let qs = o.qids.map(id => S.questions.find(q => q.id === id)).filter(Boolean);
   if (o.shuffleQ) qs = shuffle(qs);
@@ -1190,7 +677,7 @@ function viewQuiz() {
     h('div', {class: 'pbar'}, bar),
     h('div', {class: 'qbig'}, `Câu ${idx + 1}. ${q.text}`), mediaBox, optBtns,
     h('div', {class: 'navbar'}, h('div', {class: 'in'},
-      h('button', {class: 'btn x', 'aria-label': 'Thoát', onclick: quitQuiz}, '✖'),
+      h('button', {class: 'btn', onclick: quitQuiz}, '✖'),
       h('button', {class: 'btn', disabled: idx === 0, onclick: () => go(-1)}, '◀ Trước'),
       h('button', {class: 'btn', disabled: idx === total - 1, onclick: () => go(1)}, 'Sau ▶'),
       h('button', {class: 'btn primary', onclick: () => finishQuiz(false)}, '✔ Hoàn thành')))));
@@ -1236,90 +723,7 @@ function resultModal(score, correct, total, review) {
   });
 }
 
-/* ----- Luyện / kiểm tra phát âm: nói vào micro -> trình duyệt nhận dạng -> so từng từ -> chỉ ra từ sai ----- */
-// GIỚI HẠN: chỉ phát hiện lỗi ở mức TỪ (máy nghe thành từ khác hoặc không nghe thấy), chưa chỉ ra được âm cụ thể.
-function startPractice(sid, ids, startAt) {
-  if (!ids.length) { toast('Chưa có mục nào để luyện.'); return; }
-  P = {sid, ids, i: startAt || 0, back: '#/s/' + sid + '/speak'};
-  if (location.hash === '#/practice') render(); else location.hash = '#/practice';
-}
-const SPEECH_ERRORS = {
-  'not-allowed': 'Chưa được cấp quyền micro. Hãy cho phép micro cho trang web này (iPhone: Cài đặt > Safari > Micro; và bật Đọc chính tả/Siri).',
-  'service-not-allowed': 'Trình duyệt không cho dùng nhận dạng giọng nói. iPhone: hãy mở bằng Safari và bật Đọc chính tả trong Cài đặt > Cài đặt chung > Bàn phím.',
-  'no-speech': 'Máy không nghe thấy giọng nói. Hãy nói to, rõ và gần micro hơn rồi thử lại.',
-  'audio-capture': 'Không tìm thấy micro. Hãy kiểm tra micro rồi thử lại.',
-  'network': 'Không kết nối được dịch vụ nhận dạng. Hãy kiểm tra Internet.',
-  'language-not-supported': 'Trình duyệt chưa hỗ trợ nhận dạng ngôn ngữ này.',
-};
-function viewPractice() {
-  if (!P) { location.replace('#/'); return; }
-  const item = S.speaking.find(x => x.id === P.ids[P.i]);
-  if (!item) { const b = P.back; P = null; location.replace(b); return; }
-  const seq = renderSeq, total = P.ids.length;
-  const state = h('div', {class: 'center muted', style: {minHeight: '1.5em'}}, SpeechRec ? 'Bấm micro, đọc to và rõ. Máy tự dừng khi bạn ngừng nói.' : '');
-  const score = h('div', {class: 'score'}), result = h('div', {});
-  const mic = h('button', {class: 'mic', 'aria-label': 'Bắt đầu nói', disabled: !SpeechRec, onclick: toggle}, '🎤');
-  let rec = null;
-
-  function showResult(res, heard) {
-    const passed = res.score >= PRONUNCIATION_PASS;
-    score.className = 'score ' + (passed ? 'c-green' : 'c-red');
-    score.textContent = `${fmt(res.score)}/100 – ${passed ? 'ĐẠT ✔' : 'CHƯA ĐẠT ✖'}`;
-    const errs = res.words.filter(x => x.st !== 'ok');
-    result.replaceChildren(
-      h('div', {class: 'words'}, res.words.map(x => h('span', {class: 'w ' + x.st}, x.w))),
-      h('p', {class: 'center'}, h('span', {class: 'muted'}, 'Máy nghe được: '), `“${heard}”`),
-      errs.length ? h('div', {}, h('h4', {}, 'Lỗi phát âm:'), h('ul', {class: 'errs'}, errs.map(x =>
-        h('li', {}, x.st === 'missing' ? `“${x.w}”: không nghe thấy (bị bỏ sót hoặc đọc quá nhỏ)`
-          : x.st === 'close' ? `“${x.w}”: gần đúng, máy nghe thành “${x.got}” – cần đọc rõ hơn`
-          : `“${x.w}”: bị nghe thành “${x.got}” – phát âm sai`))))
-        : h('p', {class: 'center c-green'}, 'Không phát hiện lỗi phát âm 🎉'),
-      h('p', {class: 'muted small center'}, 'Lưu ý: máy chỉ so sánh ở mức từ, chưa chỉ ra được âm cụ thể bị sai.'));
-  }
-  function finish(heard, error) {
-    if (seq !== renderSeq) return;                                      // đã chuyển màn hình
-    mic.classList.remove('on'); mic.disabled = false; rec = null;
-    if (error) { state.textContent = '⚠ ' + (SPEECH_ERRORS[error] || 'Lỗi nhận dạng: ' + error); return; }
-    if (!heard) { state.textContent = '⚠ ' + SPEECH_ERRORS['no-speech']; return; }
-    const res = comparePronunciation(item.text, heard);
-    state.textContent = 'Xong! Bấm micro để thử lại.';
-    showResult(res, heard);
-    guard(() => put('sresults', {item_id: item.id, taken_at: nowStr(), score: res.score, heard}));   // lưu lịch sử để tô màu ở danh sách
-  }
-  function toggle() {
-    if (rec) { try { rec.stop(); } catch (e) { /* bỏ qua */ } return; }       // đang nghe -> dừng và chấm
-    let heard = '', error = '';
-    rec = new SpeechRec(); activeRec = rec;
-    rec.lang = item.lang; rec.interimResults = false; rec.maxAlternatives = 1; rec.continuous = false;
-    rec.onresult = e => { heard = Array.from(e.results).map(r => r[0].transcript).join(' ').trim(); };
-    rec.onerror = e => { error = e.error || 'error'; };
-    const timer = setTimeout(() => { try { rec.stop(); } catch (e) { /* bỏ qua */ } }, MAX_RECORD_SECONDS * 1000);
-    rec.onend = () => { clearTimeout(timer); if (rec && rec.__stale) return; if (activeRec === rec) activeRec = null; finish(heard, error === 'aborted' ? '' : error); };
-    try { rec.start(); } catch (e) { rec = null; activeRec = null; state.textContent = '⚠ Không bắt đầu được: ' + e.message; return; }
-    mic.classList.add('on'); state.textContent = '🔴 Đang nghe... hãy đọc to và rõ (bấm lại để dừng)';
-    score.textContent = ''; result.replaceChildren();
-  }
-  const go = d => { const j = P.i + d; if (j >= 0 && j < total) { P.i = j; render(); } };
-  const exit = () => { const b = P.back; P = null; location.replace(b); };
-  mount(h('div', {class: 'wrap'},
-    h('div', {class: 'qhead'}, h('b', {}, '🎤 Luyện phát âm'), h('span', {class: 'muted'}, `Mục ${P.i + 1}/${total}`)),
-    h('div', {class: 'target'}, item.text),
-    h('div', {class: 'center muted small'}, 'Ngôn ngữ nhận dạng: ' + (LANG_NAMES[item.lang] || item.lang)),
-    item.audio ? h('div', {class: 'qmedia', id: 'sample'}) : null,
-    !SpeechRec && h('div', {class: 'card warn small'}, 'Trình duyệt này chưa hỗ trợ nhận dạng giọng nói. Hãy dùng Chrome, Edge hoặc Safari (iPhone, Mac). Trên iPhone, nhận dạng giọng nói chỉ chạy trong Safari, không chạy trong Chrome iOS.'),
-    mic, state, score, result,
-    h('div', {class: 'navbar'}, h('div', {class: 'in'},
-      h('button', {class: 'btn', 'aria-label': 'Thoát', onclick: exit}, '✖ Thoát'),
-      h('button', {class: 'btn', disabled: P.i === 0, onclick: () => go(-1)}, '◀ Trước'),
-      h('button', {class: 'btn', disabled: P.i === total - 1, onclick: () => go(1)}, 'Sau ▶')))));
-  if (item.audio) getMedia(item.audio).then(rec2 => {
-    const box = $('#sample');
-    if (seq === renderSeq && rec2 && box) box.append(h('audio', {controls: true, src: urlOf(rec2.blob), preload: 'metadata'}));
-  });
-}
-
-/* ---------- 9. KHỞI ĐỘNG ---------- */
-window.__qz = {parseRawText, comparePronunciation, opcodes, similarity, S};   // dùng cho kiểm thử tự động
+/* ---------- 8. KHỞI ĐỘNG ---------- */
 (async function init() {
   try { await IDB.open(); await loadAll(); }
   catch (e) { $('#app').replaceChildren(h('div', {class: 'wrap'}, h('p', {}, 'Trình duyệt không cho phép lưu dữ liệu (IndexedDB). Hãy thoát chế độ riêng tư hoặc đổi trình duyệt. ' + (e && e.message || '')))); return; }

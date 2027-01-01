@@ -1,5 +1,5 @@
 // Service worker: cho phép dùng offline. Mỗi lần có mạng sẽ tự lấy bản mới nhất.
-const CACHE = 'baitn-v1';
+const CACHE = 'baitn-v4';
 const ASSETS = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS)).then(() => self.skipWaiting()));
@@ -11,6 +11,8 @@ self.addEventListener('activate', e => {
 self.addEventListener('fetch', e => {
   if (e.request.method !== 'GET' || new URL(e.request.url).origin !== location.origin) return;
   e.respondWith(fetch(e.request).then(res => {
+    // Chỉ lưu bản tải về thành công. Nếu máy chủ trả lỗi (vd trang bị tạm dừng) thì dùng bản đã lưu, không ghi đè.
+    if (!res.ok) return caches.match(e.request).then(r => r || res);
     const copy = res.clone();
     caches.open(CACHE).then(c => c.put(e.request, copy));
     return res;

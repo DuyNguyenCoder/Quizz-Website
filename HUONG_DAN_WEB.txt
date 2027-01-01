@@ -84,7 +84,14 @@ CHUYỂN DỮ LIỆU GIỮA MÁY TÍNH VÀ WEB
   Web -> máy tính: trong web "Xuất gói" > (iPhone) "Lưu / chia sẻ" > "Lưu vào Tệp" hoặc AirDrop,
   rồi trên máy tính bấm "Nhập gói".
   Gói chứa câu hỏi, ảnh, âm thanh, video, ngày thêm và cả các mục luyện phát âm (kèm file mẫu).
-  Nhập lại cùng một gói nhiều lần không bị trùng. Lịch sử làm bài và điểm của mỗi thiết bị tính riêng.
+  KÈM TIẾN ĐỘ HỌC: khi xuất, hộp thoại có ô "Kèm lịch sử làm bài" (mặc định bật). Gói sẽ lưu:
+    - từng câu là Sai (đỏ), Lúc đúng lúc sai (vàng) hay Đúng (xanh), cùng số lần đúng / sai;
+    - điểm cao nhất của từng mục;
+    - toàn bộ các lần làm bài và các lần luyện phát âm.
+  Nhập gói vào máy khác (web hoặc phần mềm máy tính) thì màu từng câu và điểm cao nhất hiện lại y như cũ,
+  và "Làm lại câu sai" cũng giữ đúng các câu đang sai. Bỏ tick ô này nếu chỉ muốn chuyển câu hỏi.
+  Nhập lại cùng một gói nhiều lần không bị trùng câu và không nhân đôi lịch sử.
+  Nếu máy nhận đã có sẵn lịch sử riêng thì lịch sử trong gói được GỘP thêm vào, không xóa cái cũ.
 
 LƯU Ý CHUNG
   - Dữ liệu nằm trong trình duyệt: xóa dữ liệu trình duyệt hoặc gỡ ứng dụng sẽ mất dữ liệu. Hãy xuất gói sao lưu.
